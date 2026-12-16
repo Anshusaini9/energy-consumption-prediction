@@ -1,5 +1,7 @@
 # Energy Consumption Prediction & Anomaly Detection
 
+**Live demo:** https://energy-anomaly-dashboard.streamlit.app
+
 Predict household appliance energy use (10-minute intervals) and flag unusual spikes, with an interactive Streamlit dashboard.
 
 **Dataset:** UCI Appliances Energy Prediction (19,735 rows, Jan-May 2016)
