@@ -18,6 +18,7 @@ Predict household appliance energy use (10-minute intervals) and flag unusual sp
 | Linear Regression | 25.97 | 0.538 |
 | Random Forest | 25.42 | 0.550 |
 | XGBoost | 25.26 | 0.556 |
+
 *Note: The Dashboard shows R² 0.559 (computed from saved predictions).*
 
 ## Key findings
