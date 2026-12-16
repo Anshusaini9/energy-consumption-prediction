@@ -1,0 +1,11 @@
+,mean_abs_shap
+is_weekend,0.02074553
+hour,0.82229435
+lag_144,0.9478823
+day_of_week,1.3398814
+hour_sin,1.9505618
+lights,2.1323533
+lag_6,2.7588987
+hour_cos,5.010039
+roll_mean_6,5.2747507
+lag_1,42.976395
